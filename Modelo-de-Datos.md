@@ -1,0 +1,1 @@
+![EER Diagram](https://raw.githubusercontent.com/salchichongallo/carnicos/master/resources/design/carnicos_eer.svg?sanitize=true)
